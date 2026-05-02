@@ -1,0 +1,24 @@
+.hero{
+    background-image: url('navimg.jpg');
+    background-size: cover;
+    background-position: center;
+  ;
+    
+}
+.box{
+    display: flex;
+    gap: 10px;
+    flex-direction: row;
+    
+}
+.box1{
+     /* background: #ddd; */
+  padding: 20px;
+  flex: 1; 
+}
+.one{
+    color: blue;
+}
+.two{
+    color: turquoise;
+}
